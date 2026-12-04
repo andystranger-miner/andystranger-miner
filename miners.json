@@ -1,0 +1,19 @@
+{
+  "miners": [
+    {
+      "name": "andystranger-miner",
+      "operator": "andystranger-miner",
+      "miner": "5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy",
+      "endpoint": "https://45-76-177-85.sslip.io",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "gpu": "NVIDIA RTX A40 48GB",
+      "calibrationVersion": 2,
+      "capGflopsPerSec": 74908,
+      "worker": "0.1.575",
+      "minEscrowFlop": 7.0,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    }
+  ]
+}
