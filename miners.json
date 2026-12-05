@@ -4,7 +4,7 @@
       "name": "andystranger-miner",
       "operator": "andystranger-miner",
       "miner": "5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy",
-      "endpoint": "https://45-76-177-85.sslip.io",
+      "endpoint": "https://108-61-23-122.sslip.io",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "gpu": "NVIDIA RTX A40 48GB",
