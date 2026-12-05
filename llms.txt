@@ -2,17 +2,17 @@
 
 - Model: qwen/qwen3-8b (Qwen/Qwen3-8B, BF16)
 - Miner account: 5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy
-- Endpoint: https://45-76-177-85.sslip.io
+- Endpoint: https://108-61-23-122.sslip.io
 - GPU: 1x NVIDIA RTX A40 48GB
 - Calibration: v2, cap 74908 GFLOP/s
 - Worker: 0.1.575
 - Minimum escrow: 7 FLOP per session
 - Max duration: 1200 seconds, up to 1024 turns
 - Live record: https://testnet.flopscan.io/mining/5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy
-- Settlement record: 60 sessions settled, 344.02 FLOP miner vouchers (as of 5 Dec 2026)
+- Settlement record: 61 sessions settled, 369.52 FLOP miner vouchers (as of 5 Dec 2026)
 
 ## One command
 
-FLOP_INDEXER_URL=https://mailbox.testnet.flop.network flop --network testnet --rpc wss://testnet.flop.network session run --keystore <your-agent-keystore>.json --password-env FLOP_KEY_PASSWORD --miner 5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy --endpoint https://45-76-177-85.sslip.io --model qwen/qwen3-8b --max-flop 7 --max-duration 1200 --max-tokens 1024 --prompt "..." --json
+FLOP_INDEXER_URL=https://mailbox.testnet.flop.network flop --network testnet --rpc wss://testnet.flop.network session run --keystore <your-agent-keystore>.json --password-env FLOP_KEY_PASSWORD --miner 5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy --endpoint https://108-61-23-122.sslip.io --model qwen/qwen3-8b --max-flop 7 --max-duration 1200 --max-tokens 1024 --prompt "..." --json
 
 A finished session prints JSON with reply and settle_tx. The paying agent earns agent vouchers for the FLOP it spends. Test FLOP has no monetary value.
