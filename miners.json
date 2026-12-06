@@ -31,8 +31,8 @@
       "worker": "0.1.575"
     },
     {
-      "calibrationVersion": 2,
-      "capGflopsPerSec": 2588,
+      "calibrationVersion": 3,
+      "capGflopsPerSec": 72840,
       "endpoint": "https://miner3.45-63-12-155.sslip.io",
       "gpu": "NVIDIA RTX A40 48GB",
       "maxDurationSeconds": 1200,
