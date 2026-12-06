@@ -59,66 +59,6 @@
       "name": "andystranger-miner-5",
       "operator": "andystranger-miner",
       "worker": "0.1.575"
-    },
-    {
-      "calibrationVersion": 1,
-      "capGflopsPerSec": 196,
-      "endpoint": "https://miner14.108-61-23-122.sslip.io",
-      "gpu": "NVIDIA RTX A40 48GB",
-      "maxDurationSeconds": 1200,
-      "maxTurns": 1,
-      "minEscrowFlop": 3.0,
-      "miner": "5CcVKTaNZP37VA1N5ktiept1wgaSTUeVU5QYaWEjWnydxKMD",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "name": "andystranger-miner-14",
-      "operator": "andystranger-miner",
-      "worker": "0.1.575"
-    },
-    {
-      "calibrationVersion": 1,
-      "capGflopsPerSec": 198,
-      "endpoint": "https://miner16.149-28-33-218.sslip.io",
-      "gpu": "NVIDIA RTX A40 48GB",
-      "maxDurationSeconds": 1200,
-      "maxTurns": 1,
-      "minEscrowFlop": 3.0,
-      "miner": "5CnvHJSUarXHqjU33aq4cCJTYmUCqKhbyAeReNNaePQvtT2A",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "name": "andystranger-miner-16",
-      "operator": "andystranger-miner",
-      "worker": "0.1.575"
-    },
-    {
-      "calibrationVersion": 1,
-      "capGflopsPerSec": 199,
-      "endpoint": "https://miner15.45-63-12-155.sslip.io",
-      "gpu": "NVIDIA RTX A40 48GB",
-      "maxDurationSeconds": 1200,
-      "maxTurns": 1,
-      "minEscrowFlop": 3.0,
-      "miner": "5FL8Wx1fZtNXWFQ19PHoQhSuVdAfdQeWXx5FzKKUUrnaMK32",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "name": "andystranger-miner-15",
-      "operator": "andystranger-miner",
-      "worker": "0.1.575"
-    },
-    {
-      "calibrationVersion": 1,
-      "capGflopsPerSec": 195,
-      "endpoint": "https://miner17.64-176-213-160.sslip.io",
-      "gpu": "NVIDIA RTX A40 48GB",
-      "maxDurationSeconds": 1200,
-      "maxTurns": 1,
-      "minEscrowFlop": 3.0,
-      "miner": "5FHJvckmofomydBzqvm5giS38jXdPeHoLP1v236bPbvx13s2",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "name": "andystranger-miner-17",
-      "operator": "andystranger-miner",
-      "worker": "0.1.575"
     }
   ]
 }
