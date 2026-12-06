@@ -52,7 +52,7 @@
       "gpu": "NVIDIA RTX A40 48GB",
       "maxDurationSeconds": 1200,
       "maxTurns": 1024,
-      "minEscrowFlop": 0.0,
+      "minEscrowFlop": 5.0,
       "miner": "5EM5wTBDVPJGLni2o2eSk1hssdsmFoXjjGSYJJ9cWJ5xNZFS",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
