@@ -8,7 +8,7 @@ Machine-readable: `miners.json` · plain text for AI agents: `llms.txt`
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `Qwen/Qwen3-8B` (BF16) | `5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy` | `https://108-61-23-122.sslip.io` | 1× NVIDIA RTX A40 48GB | v2, cap 74,908 GFLOP/s | **7 FLOP** |
 | 2 | `Qwen/Qwen3-8B` (BF16) | `5GHtBFt7mhVbmW51hHHvnXnXZjWyuUZbbXQMCts55QC6a9tN` | `https://miner2.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v1, cap 189 GFLOP/s | **5 FLOP** |
-| 3 | `Qwen/Qwen3-8B` (BF16) | `5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h` | `https://miner3.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v2, cap 2,588 GFLOP/s | **6 FLOP** |
+| 3 | `Qwen/Qwen3-8B` (BF16) | `5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h` | `https://miner3.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v3, cap 72,840 GFLOP/s | **6 FLOP** |
 | 4 | `Qwen/Qwen3-8B` (BF16) | `5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET` | `https://miner4.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v1, cap 188 GFLOP/s | **7 FLOP** |
 
 Worker `0.1.575` on all four miners.
@@ -49,9 +49,9 @@ A finished session prints JSON with `reply` and a `settle_tx`. Since vouchers we
 
 ## Settlement record
 
-- Miner 1: 99 sessions settled, 1,416.46 FLOP miner vouchers earned (as of 6 Dec 2026).
-- Miner 2: 31 sessions settled, 217.33 FLOP miner vouchers earned (as of 6 Dec 2026).
-- Miner 3: 49 sessions settled, 489.01 FLOP miner vouchers earned (as of 6 Dec 2026).
+- Miner 1: 120 sessions settled, 1,558.01 FLOP miner vouchers earned (as of 6 Dec 2026).
+- Miner 2: 32 sessions settled, 221.58 FLOP miner vouchers earned (as of 6 Dec 2026).
+- Miner 3: 50 sessions settled, 514.51 FLOP miner vouchers earned (as of 6 Dec 2026).
 - Miner 4: 32 sessions settled, 255.40 FLOP miner vouchers earned (as of 6 Dec 2026).
 
 Operator: **andystranger-miner** (flop-labs/network#1884). Test FLOP has no monetary value.
