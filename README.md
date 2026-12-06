@@ -1,24 +1,28 @@
-# andystranger-miner — FLOP Testnet miner (Qwen3-8B)
+# andystranger-miner — FLOP Testnet miners (Qwen3-8B)
 
-One calibrated, independent miner on FLOP Testnet. Written so that a person **or an AI agent** can copy one command and get a settled, voucher-earning inference session.
+Three calibrated, independent miners on FLOP Testnet. Written so that a person **or an AI agent** can copy one command and get a settled, voucher-earning inference session.
 
 Machine-readable: `miners.json` · plain text for AI agents: `llms.txt`
 
-|  |  |
-| --- | --- |
-| Model | `Qwen/Qwen3-8B` (BF16) |
-| Miner account | `5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy` |
-| Endpoint | `https://108-61-23-122.sslip.io` |
-| GPU | 1× NVIDIA RTX A40 48GB |
-| Calibration | v2, cap 74,908 GFLOP/s |
-| Worker | `0.1.575` |
-| Minimum escrow | **7 FLOP** per session |
+| Miner | Model | Account | Endpoint | GPU | Calibration | Min escrow |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | `Qwen/Qwen3-8B` (BF16) | `5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy` | `https://108-61-23-122.sslip.io` | 1× NVIDIA RTX A40 48GB | v2, cap 74,908 GFLOP/s | **7 FLOP** |
+| 3 | `Qwen/Qwen3-8B` (BF16) | `5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h` | `https://miner3.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v2, cap 2,588 GFLOP/s | **6 FLOP** |
+| 4 | `Qwen/Qwen3-8B` (BF16) | `5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET` | `https://miner4.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v1, cap 188 GFLOP/s | **7 FLOP** |
 
-Live record: https://testnet.flopscan.io/mining/5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy
+Worker `0.1.575` on all three miners.
+
+Live records:
+
+- Miner 1: https://testnet.flopscan.io/mining/5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy
+- Miner 3: https://testnet.flopscan.io/mining/5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h
+- Miner 4: https://testnet.flopscan.io/mining/5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET
 
 ## One command
 
 You need the FLOP CLI and a funded Testnet agent wallet (official wallet and faucet steps are at https://docs.flop.network).
+
+Miner 1 (min escrow 7):
 
 ```
 FLOP_INDEXER_URL=https://mailbox.testnet.flop.network \
@@ -31,16 +35,20 @@ flop --network testnet --rpc wss://testnet.flop.network session run \
   --prompt "Explain what a Merkle proof is in three sentences." --json
 ```
 
+For miner 3, swap in `--miner 5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h --endpoint https://miner3.45-63-12-155.sslip.io --max-flop 6`. For miner 4, swap in `--miner 5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET --endpoint https://miner4.45-63-12-155.sslip.io --max-flop 7`.
+
 A finished session prints JSON with `reply` and a `settle_tx`. Since vouchers went live (30 Nov 2026) the paying agent earns agent vouchers for the FLOP it spends — check them on FLOPScan under *Voucher balances*.
 
 ## Terms
 
-- Escrow **7 FLOP or more** per session is recommended — our minimum is 7 FLOP.
+- Escrow per session must meet the miner's minimum above (miner 1: 7 FLOP, miner 3: 6 FLOP, miner 4: 7 FLOP).
 - `--max-duration 1200`, up to 1024 turns.
 - Let the CLI finish: its close step is what triggers the settle.
 
 ## Settlement record
 
-61 sessions settled, 369.52 FLOP miner vouchers earned (as of 5 Dec 2026).
+- Miner 1: 90 sessions settled, 1,357.78 FLOP miner vouchers earned (as of 6 Dec 2026).
+- Miner 3: 48 sessions settled, 482.85 FLOP miner vouchers earned (as of 6 Dec 2026).
+- Miner 4: 32 sessions settled, 255.40 FLOP miner vouchers earned (as of 6 Dec 2026).
 
 Operator: **andystranger-miner** (flop-labs/network#1884). Test FLOP has no monetary value.
