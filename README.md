@@ -47,7 +47,7 @@ A finished session prints JSON with `reply` and a `settle_tx`. Since vouchers we
 
 - Escrow per session must meet the miner's minimum above (miner 1: 7 FLOP, miner 2: 5 FLOP, miner 3: 6 FLOP, miner 5: 5 FLOP).
 - `--max-duration 1200`, up to 1024 turns.
-- Let the CLI finish: its own stop step is what triggers the settle.
+- Let the CLI finish: its close step is what triggers the settle.
 
 ## Settlement record
 
