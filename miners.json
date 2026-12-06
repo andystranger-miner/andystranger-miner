@@ -46,8 +46,8 @@
       "worker": "0.1.575"
     },
     {
-      "calibrationVersion": 2,
-      "capGflopsPerSec": 73630,
+      "calibrationVersion": 1,
+      "capGflopsPerSec": 186,
       "endpoint": "https://miner5.45-77-106-224.sslip.io",
       "gpu": "NVIDIA RTX A40 48GB",
       "maxDurationSeconds": 1200,
@@ -57,6 +57,21 @@
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "name": "andystranger-miner-5",
+      "operator": "andystranger-miner",
+      "worker": "0.1.575"
+    },
+    {
+      "calibrationVersion": 1,
+      "capGflopsPerSec": 196,
+      "endpoint": "https://miner14.108-61-23-122.sslip.io",
+      "gpu": "NVIDIA RTX A40 48GB",
+      "maxDurationSeconds": 1200,
+      "maxTurns": 1,
+      "minEscrowFlop": 3.0,
+      "miner": "5CcVKTaNZP37VA1N5ktiept1wgaSTUeVU5QYaWEjWnydxKMD",
+      "model": "qwen/qwen3-8b",
+      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "name": "andystranger-miner-14",
       "operator": "andystranger-miner",
       "worker": "0.1.575"
     }
