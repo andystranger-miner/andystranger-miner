@@ -106,10 +106,10 @@
       "worker": "0.1.575"
     },
     {
-      "calibrationVersion": 1,
-      "capGflopsPerSec": 198,
+      "calibrationVersion": 3,
+      "capGflopsPerSec": 72728,
       "endpoint": "https://miner27.64-176-213-160.sslip.io",
-      "gpu": "NVIDIA RTX A6000 48GB",
+      "gpu": "NVIDIA A40 48GB",
       "maxDurationSeconds": 1200,
       "maxTurns": 1024,
       "minEscrowFlop": 0.01,
