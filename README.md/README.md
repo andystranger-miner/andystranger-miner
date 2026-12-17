@@ -1,4 +1,4 @@
-# andystranger-miner — FLOP Testnet miners (Qwen3-8B + Qwen3-4B + Qwen3-14B)
+# andystranger-miner — FLOP Testnet miners (Qwen3-8B + Qwen3-14B)
 
 
 Eight calibrated, independent miners on FLOP Testnet. Written so that a person **or an AI agent** can copy one command, run a paid inference session, and verify the result on-chain.
@@ -16,7 +16,7 @@ Machine-readable: `miners.json` · plain text for AI agents: `llms.txt`
 | 26 (andystranger-miner-26) | `Qwen/Qwen3-14B` | `5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8` | `https://miner26.144-202-13-38.sslip.io` | 1× NVIDIA RTX A6000 48GB | v2, cap 75,670 GFLOP/s | **0.01 FLOP** |
 | 27 (andystranger-miner-27) | `Qwen/Qwen3-14B` | `5FCdbZBxjrQgSirKAU7aeDTfec29UqknLB2kKGt5QPHPDMK6` | `https://miner27.64-176-213-160.sslip.io` | 1× NVIDIA RTX A6000 48GB | v1, cap 198 GFLOP/s (v2 application pending) | **0.01 FLOP** |
 
-Worker `0.1.575` on all eight miners.
+Worker `0.1.712` on all five running miners (1, 3, 4, 21, 26).
 
 Miner 19 (andystranger-miner-19, Qwen3-4B) was closed 9 Dec 2026 and replaced by miner 27; its v2 cap 74,672 is retained and it can be revived.
 
