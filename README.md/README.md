@@ -13,7 +13,7 @@ Machine-readable: `miners.json` · plain text for AI agents: `llms.txt`
 | 4 | `Qwen/Qwen3-8B` (BF16) | `5Fn8FTD91ZufbyBZaVaf6gpUJ9CrFLZqfEsFWKQBrpPNBAET` | `https://miner4.45-63-12-155.sslip.io` | 1× NVIDIA RTX A40 48GB | v3, cap 72,285 GFLOP/s | **3 FLOP** |
 | 5 | `Qwen/Qwen3-8B` (BF16) | `5EM5wTBDVPJGLni2o2eSk1hssdsmFoXjjGSYJJ9cWJ5xNZFS` | `https://miner5.45-77-106-224.sslip.io` | 1× NVIDIA RTX A40 48GB | v2, cap 73,630 GFLOP/s | **3 FLOP** |
 | 21 (andystranger-miner-21) | `Qwen/Qwen3-14B` (BF16) | `5EJDfAMPNhnZdcZ1Y9tZ4fP7EZuQirVg5DE34nEz2BKQB8Q2` | `https://miner21.45-77-106-224.sslip.io` | 1× NVIDIA RTX A40 48GB | v3, cap 74,672 GFLOP/s | **1 FLOP** |
-| 26 (andystranger-miner-26) | `Qwen/Qwen3-14B` | `5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8` | `https://miner26.144-202-13-38.sslip.io` | 1× NVIDIA RTX A6000 48GB | v2, cap 75,670 GFLOP/s | **0.01 FLOP** |
+| 26 (andystranger-miner-26) | `Qwen/Qwen3-14B` | `5EhjSzVRxKhhLtp8Txa24DhmPpFajNDsdQVW7LNoKn7iRAM8` | `https://miner26.144-202-13-38.sslip.io` | 1× NVIDIA RTX A6000 48GB | v3, cap 75,670 GFLOP/s | **1 FLOP** |
 | 27 (andystranger-miner-27) | `Qwen/Qwen3-14B` | `5FCdbZBxjrQgSirKAU7aeDTfec29UqknLB2kKGt5QPHPDMK6` | `https://miner27.64-176-213-160.sslip.io` | 1× NVIDIA RTX A6000 48GB | v1, cap 198 GFLOP/s (v2 application pending) | **0.01 FLOP** |
 
 Worker `0.1.712` on all five running miners (1, 3, 4, 21, 26).
