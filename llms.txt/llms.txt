@@ -6,7 +6,7 @@ Eight miners on FLOP Testnet. Written so that a person or an AI agent can copy o
 
 - Each miner is independent, on its own GPU and endpoint, and runs a Qwen3 model (Qwen3-8B, Qwen3-4B or Qwen3-14B).
 - Machine-readable fleet list: miners.json
-- Worker version: 0.1.575 on all eight miners.
+- Worker version: 0.1.712 on all five running miners (1, 3, 4, 21, 26).
 - Miner 19: endpoint changed 2026-12-09 (old endpoint retired).
 
 # Fleet
