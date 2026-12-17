@@ -1,19 +1,19 @@
 {
   "miners": [
     {
-   "calibrationVersion": 3,
+      "calibrationVersion": 3,
       "capGflopsPerSec": 74908,
       "endpoint": "https://108-61-23-122.sslip.io",
       "gpu": "NVIDIA RTX A40 48GB",
       "maxDurationSeconds": 1200,
       "maxTurns": 1024,
-            "minEscrowFlop": 1,
+      "minEscrowFlop": 1,
       "miner": "5DtBQnZZC17AzcoMFRhNarz9rSYxMeiALTSch98znGGekYMy",
       "model": "qwen/qwen3-8b",
       "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
       "name": "andystranger-miner",
       "operator": "andystranger-miner",
-        "worker": "0.1.712"
+      "worker": "0.1.712"
     },
     {
       "calibrationVersion": 2,
@@ -31,19 +31,19 @@
       "worker": "0.1.575"
     },
     {
-      "calibrationVersion": 3,
+      "calibrationVersion": 4,
       "capGflopsPerSec": 72840,
       "endpoint": "https://miner3.45-63-12-155.sslip.io",
       "gpu": "NVIDIA RTX A40 48GB",
       "maxDurationSeconds": 1200,
       "maxTurns": 1024,
-      "minEscrowFlop": 3.0,
+      "minEscrowFlop": 1.0,
       "miner": "5DS2wGkKoHnboFCNiKYMAGty7wNFXW5Y31RM3juJkxDVoD6h",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "name": "andystranger-miner-3",
       "operator": "andystranger-miner",
-      "worker": "0.1.575"
+      "worker": "0.1.712"
     },
     {
       "calibrationVersion": 3,
@@ -76,19 +76,19 @@
       "worker": "0.1.575"
     },
     {
-          "calibrationVersion": 3,
+      "calibrationVersion": 3,
       "capGflopsPerSec": 74672,
       "endpoint": "https://miner21.45-77-106-224.sslip.io",
       "gpu": "NVIDIA RTX A40 48GB",
       "maxDurationSeconds": 1200,
       "maxTurns": 1024,
-          "minEscrowFlop": 1,
+      "minEscrowFlop": 1.0,
       "miner": "5EJDfAMPNhnZdcZ1Y9tZ4fP7EZuQirVg5DE34nEz2BKQB8Q2",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "name": "andystranger-miner-21",
       "operator": "andystranger-miner",
-          "worker": "0.1.712"
+      "worker": "0.1.712"
     },
     {
       "calibrationVersion": 2,
